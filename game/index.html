@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOMET KITCHEN — a roguelike deckbuilder food-truck odyssey</title>
+<style>
+  body { margin:0; background:#1d1145; display:flex; flex-direction:column; align-items:center;
+         font-family:system-ui,sans-serif; color:#fff; }
+  canvas { width:min(1280px,100vw); height:auto; display:block; }
+  #hint { padding:8px; font-size:14px; opacity:.85; text-align:center; }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="800"></canvas>
+<div id="hint">Click a card, then a customer · keys 1-9 play cards · Space ends turn · D views your deck · chain different flavour tags for taste combos</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
